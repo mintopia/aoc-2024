@@ -1,5 +1,7 @@
 name: Run All Days
-on: push
+on:
+  - push
+  - workflow_dispatch
 jobs:
   run-all:
     runs-on: ubuntu-latest
